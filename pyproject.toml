@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "calibration-medmnist"
+version = "1.0.0"
+description = "Course-scale BSCE-GRA reproduction for calibrated and selective pneumonia classification"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = "MIT"
+authors = [{ name = "Project contributor" }]
+dependencies = [
+  "numpy>=1.26,<3",
+  "pandas>=2.2,<4",
+  "matplotlib>=3.8,<4",
+  "scikit-learn>=1.4,<2",
+  "scipy>=1.11,<2",
+  "PyYAML>=6,<7",
+  "torch>=2.1",
+  "medmnist>=3.0,<4",
+  "psutil>=5.9",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8",
+  "ruff>=0.8",
+]
+
+[project.scripts]
+calibration-medmnist = "calibration_medmnist.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"paper/*.py" = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"

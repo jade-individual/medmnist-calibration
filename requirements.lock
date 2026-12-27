@@ -1,0 +1,20 @@
+# Validated dependency snapshot for the course submission (2026-12-22).
+# Python 3.12.14 on Windows 10; PyTorch was the CPU build (2.15.0+cpu).
+# Install: python -m pip install -r requirements.lock
+#          python -m pip install -e . --no-deps
+# For a CPU-only PyTorch wheel, follow the official index for this version
+# before installing the remaining lines.
+numpy==2.3.5
+pandas==3.0.1
+matplotlib==3.11.2
+scikit-learn==1.10.0
+scipy==1.18.1
+PyYAML==6.0.5
+torch==2.15.0
+torchvision==0.29.2
+medmnist==3.0.2
+scikit-image==0.26.0
+Pillow==12.3.0
+psutil==7.2.2
+pytest==9.2.0
+ruff==0.17.8

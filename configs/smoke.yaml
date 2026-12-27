@@ -1,0 +1,36 @@
+name: smoke-test
+
+data:
+  root: data/raw
+  image_size: 32
+  batch_size: 32
+  val_fraction: 0.2
+  split_seed: 2026
+  num_workers: 0
+  max_train_samples: 128
+  max_val_samples: 64
+  max_calibration_samples: 64
+  max_test_samples: 64
+
+model:
+  channels: [4, 8]
+  dropout: 0.1
+  num_classes: 2
+
+train:
+  max_epochs: 2
+  patience: 2
+  learning_rate: 0.003
+  weight_decay: 0.0001
+  num_threads: 4
+  focal_gamma: 2.0
+  bsce_gamma: 2.0
+  bsce_norm: 2.0
+
+evaluation:
+  ece_bins: 5
+  coverage_levels: [0.8, 0.9, 1.0]
+
+main_losses: [ce, focal, bsce_gra]
+ablation_losses: [bsce_gra_no_sg]
+seeds: [0]

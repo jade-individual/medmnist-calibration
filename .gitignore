@@ -1,0 +1,25 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+coverage.xml
+htmlcov/
+.coverage
+.DS_Store
+.env
+
+# Raw data and model checkpoints are regenerated from public sources.
+data/raw/*.npz
+data/processed/
+artifacts/
+*.pt
+paper/build/
+results/suite_run.log
+
+# Local notebook and operating-system scratch files.
+.ipynb_checkpoints/
+Thumbs.db

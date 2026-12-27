@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this course project, please cite the reproduction and the original works."
+title: "Calibration and Selective Prediction for Medical Image Classification: A Course-Scale Reproduction of BSCE-GRA"
+authors:
+  - name: "Project contributor"
+version: 1.0.0
+date-released: "2026-12-22"
+license: MIT
+references:
+  - type: conference-paper
+    title: "Uncertainty Weighted Gradients for Model Calibration"
+    authors:
+      - family-names: "Lin"
+        given-names: "Jinxu"
+      - family-names: "Tao"
+        given-names: "Linwei"
+      - family-names: "Dong"
+        given-names: "Minjing"
+      - family-names: "Xu"
+        given-names: "Chang"
+    conference: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    year: 2025
+    doi: "10.48550/arXiv.2503.22725"
